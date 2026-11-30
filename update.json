@@ -1,12 +1,11 @@
 {
   "release": {
-    "versionCode": 22,
-    "versionName": "0.8.4",
+    "versionCode": 23,
+    "versionName": "0.9.0",
     "minVersionCode": 0,
-    "notes": "Мой список открывается сразу из кеша и не теряет тайтлы; Продолжить учитывает серии, отмеченные в Shikimori",
-    "android": "https://github.com/M2203114/anitv-releases/releases/download/v0.8.4/Peek-0.8.4-tv.apk",
-    "ios": "https://github.com/M2203114/anitv-releases/releases/download/v0.8.4/Peek-0.8.4-unsigned.ipa",
-    "mac": "https://github.com/M2203114/anitv-releases/releases/download/v0.8.4/Peek-0.8.4-mac.zip",
-    "windows": "https://github.com/M2203114/anitv-releases/releases/download/v0.8.4/Peek-0.8.4-windows.msi"
+    "notes": "Манга и манхва: продолжайте следующую главу прямо из вертикальной ленты. История, глава и страница синхронизируются между устройствами при входе в один аккаунт Shikimori. Удержите обложку в «Продолжить чтение», чтобы убрать тайтл из истории. Панели читалки плавно появляются и исчезают по нажатию.",
+    "android": "https://github.com/M2203114/anitv-releases/releases/download/v0.9.0/Peek-0.9.0-tv.apk",
+    "ios": "https://github.com/M2203114/anitv-releases/releases/download/v0.9.0/Peek-0.9.0-unsigned.ipa",
+    "mac": "https://github.com/M2203114/anitv-releases/releases/download/v0.9.0/Peek-0.9.0-mac.zip"
   }
 }
