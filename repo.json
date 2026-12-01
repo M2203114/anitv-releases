@@ -18,6 +18,14 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "0.9.1",
+          "date": "2026-12-01",
+          "localizedDescription": "Исправлен вход в MangaLib: карточки манги и главы, требующие авторизации, открываются с аккаунтом AnimeLib из профиля Peek.",
+          "downloadURL": "https://github.com/M2203114/anitv-releases/releases/download/v0.9.1/Peek-0.9.1-unsigned.ipa",
+          "size": 5922141,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.9.0",
           "date": "2026-11-30",
           "localizedDescription": "Манга и манхва: продолжайте следующую главу прямо из вертикальной ленты. История, глава и страница синхронизируются между устройствами при входе в один аккаунт Shikimori. Удержите обложку в «Продолжить чтение», чтобы убрать тайтл из истории. Панели читалки плавно появляются и исчезают по нажатию.",
@@ -186,11 +194,11 @@
           "minOSVersion": "17.0"
         }
       ],
-      "version": "0.9.0",
-      "versionDate": "2026-11-30",
-      "versionDescription": "Манга и манхва: продолжайте следующую главу прямо из вертикальной ленты. История, глава и страница синхронизируются между устройствами при входе в один аккаунт Shikimori. Удержите обложку в «Продолжить чтение», чтобы убрать тайтл из истории. Панели читалки плавно появляются и исчезают по нажатию.",
-      "downloadURL": "https://github.com/M2203114/anitv-releases/releases/download/v0.9.0/Peek-0.9.0-unsigned.ipa",
-      "size": 5921451,
+      "version": "0.9.1",
+      "versionDate": "2026-12-01",
+      "versionDescription": "Исправлен вход в MangaLib: карточки манги и главы, требующие авторизации, открываются с аккаунтом AnimeLib из профиля Peek.",
+      "downloadURL": "https://github.com/M2203114/anitv-releases/releases/download/v0.9.1/Peek-0.9.1-unsigned.ipa",
+      "size": 5922141,
       "screenshotURLs": []
     }
   ]
