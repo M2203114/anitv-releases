@@ -6,6 +6,7 @@
     "notes": "Исправлен вход в MangaLib: карточки манги и главы, требующие авторизации, открываются с аккаунтом AnimeLib из профиля Peek.",
     "android": "https://github.com/M2203114/anitv-releases/releases/download/v0.9.1/Peek-0.9.1-tv.apk",
     "ios": "https://github.com/M2203114/anitv-releases/releases/download/v0.9.1/Peek-0.9.1-unsigned.ipa",
-    "mac": "https://github.com/M2203114/anitv-releases/releases/download/v0.9.1/Peek-0.9.1-mac.zip"
+    "mac": "https://github.com/M2203114/anitv-releases/releases/download/v0.9.1/Peek-0.9.1-mac.zip",
+    "windows": "https://github.com/M2203114/anitv-releases/releases/download/v0.9.1/Peek-0.9.1-windows.msi"
   }
 }
