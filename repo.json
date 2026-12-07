@@ -18,6 +18,14 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "0.9.2",
+          "date": "2026-12-07",
+          "localizedDescription": "iPhone: библиотека манги со статусами чтения, последняя глава и видимая кнопка Библиотека. Исправлен возврат плеера в портрет. Загрузки HLS получают до четырёх фрагментов одновременно, проверяют полноту данных и используют сохранённые фрагменты при повторе. Кнопки паузы, продолжения и удаления удобнее нажимать. Исправлена обработка возврата из окна входа AnimeLib на Apple и Windows.",
+          "downloadURL": "https://github.com/M2203114/anitv-releases/releases/download/v0.9.2/Peek-0.9.2-unsigned.ipa",
+          "size": 5973096,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.9.1",
           "date": "2026-12-01",
           "localizedDescription": "Исправлен вход в MangaLib: карточки манги и главы, требующие авторизации, открываются с аккаунтом AnimeLib из профиля Peek.",
@@ -194,11 +202,11 @@
           "minOSVersion": "17.0"
         }
       ],
-      "version": "0.9.1",
-      "versionDate": "2026-12-01",
-      "versionDescription": "Исправлен вход в MangaLib: карточки манги и главы, требующие авторизации, открываются с аккаунтом AnimeLib из профиля Peek.",
-      "downloadURL": "https://github.com/M2203114/anitv-releases/releases/download/v0.9.1/Peek-0.9.1-unsigned.ipa",
-      "size": 5922141,
+      "version": "0.9.2",
+      "versionDate": "2026-12-07",
+      "versionDescription": "iPhone: библиотека манги со статусами чтения, последняя глава и видимая кнопка Библиотека. Исправлен возврат плеера в портрет. Загрузки HLS получают до четырёх фрагментов одновременно, проверяют полноту данных и используют сохранённые фрагменты при повторе. Кнопки паузы, продолжения и удаления удобнее нажимать. Исправлена обработка возврата из окна входа AnimeLib на Apple и Windows.",
+      "downloadURL": "https://github.com/M2203114/anitv-releases/releases/download/v0.9.2/Peek-0.9.2-unsigned.ipa",
+      "size": 5973096,
       "screenshotURLs": []
     }
   ]
