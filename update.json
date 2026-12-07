@@ -6,6 +6,7 @@
     "notes": "Завершённый сезон переходит в Просмотрено. Удалённые из Продолжить тайтлы остаются скрытыми после синхронизации, а новый просмотр возвращает их в ряд. На Mac оставлена одна кнопка выхода из полного экрана. На iPhone у приостановленной загрузки появилась кнопка Докачать. На главной Android TV оценки Shikimori и AnimeLib видны вместе, цифры и подписи стали крупнее.",
     "android": "https://github.com/M2203114/anitv-releases/releases/download/v0.9.3/Peek-0.9.3-tv.apk",
     "ios": "https://github.com/M2203114/anitv-releases/releases/download/v0.9.3/Peek-0.9.3-unsigned.ipa",
-    "mac": "https://github.com/M2203114/anitv-releases/releases/download/v0.9.3/Peek-0.9.3-mac.zip"
+    "mac": "https://github.com/M2203114/anitv-releases/releases/download/v0.9.3/Peek-0.9.3-mac.zip",
+    "windows": "https://github.com/M2203114/anitv-releases/releases/download/v0.9.3/Peek-0.9.3-windows.msi"
   }
 }
