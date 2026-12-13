@@ -1,5 +1,12 @@
 {
   "release": {
+    "versionCode": 28,
+    "versionName": "0.9.5",
+    "minVersionCode": 0,
+    "notes": "Android TV. Исправлен ряд \"Продолжить\": просмотренные и скрытые тайтлы сверяются по ID при возврате на главную. Если Shikimori временно недоступен, используется сохранённый список.",
+    "android": "https://github.com/M2203114/anitv-releases/releases/download/tv-0.9.5/Peek-0.9.5-tv.apk"
+  },
+  "previousRelease": {
     "versionCode": 27,
     "versionName": "0.9.4",
     "minVersionCode": 0,

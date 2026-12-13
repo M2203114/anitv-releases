@@ -43,8 +43,15 @@
 <script>
   fetch("update.json", { cache: "no-store" }).then(r => r.json()).then(u => {
     const r = u.release;
-    document.getElementById("ver").textContent = "Версия " + r.versionName;
-    for (const k of ["ios", "android", "mac", "windows"]) if (r[k]) document.getElementById(k).href = r[k];
+    const previous = u.previousRelease;
+    const tvOnly = r.android && !r.ios && !r.mac && !r.windows && previous;
+    document.getElementById("ver").textContent = tvOnly
+      ? "Android TV " + r.versionName + " · iPhone, Mac и Windows " + previous.versionName
+      : "Версия " + r.versionName;
+    for (const k of ["ios", "android", "mac", "windows"]) {
+      const url = r[k] || (tvOnly && previous[k]);
+      if (url) document.getElementById(k).href = url;
+    }
     document.getElementById("notes").textContent = r.notes || "";
   }).catch(() => { document.getElementById("notes").textContent = "Список изменений на странице релизов."; });
 </script>
