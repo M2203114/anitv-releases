@@ -6,6 +6,7 @@
     "notes": "В библиотеке MangaLib доступны папки, поиск и постраничная загрузка. Статус можно менять удержанием обложки. Прочитанное скрывается из ряда Продолжить чтение, при возврате в Читаю сохраняется последняя глава. Локальная библиотека сохраняется. Исправлена обработка запросов при выходе и смене аккаунта.",
     "android": "https://github.com/M2203114/anitv-releases/releases/download/v0.9.4/Peek-0.9.4-tv.apk",
     "ios": "https://github.com/M2203114/anitv-releases/releases/download/v0.9.4/Peek-0.9.4-unsigned.ipa",
-    "mac": "https://github.com/M2203114/anitv-releases/releases/download/v0.9.4/Peek-0.9.4-mac.zip"
+    "mac": "https://github.com/M2203114/anitv-releases/releases/download/v0.9.4/Peek-0.9.4-mac.zip",
+    "windows": "https://github.com/M2203114/anitv-releases/releases/download/v0.9.4/Peek-0.9.4-windows.msi"
   }
 }
