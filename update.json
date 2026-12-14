@@ -6,7 +6,8 @@
     "notes": "Синхронизация прогресса, озвучки и истории чтения после входа, возврата в приложение и обрыва сети. Защита от отката при закрытии плеера на паузе и при смене аккаунта. Быстрое открытие тайтлов без ожидания оценок, резервные обложки, повтор и отмена входа по QR. Библиотека манги из истории, очередь статусов, докачка MP4 после перезапуска на Apple.",
     "android": "https://github.com/M2203114/anitv-releases/releases/download/v0.9.6/Peek-0.9.6-tv.apk",
     "ios": "https://github.com/M2203114/anitv-releases/releases/download/v0.9.6/Peek-0.9.6-unsigned.ipa",
-    "mac": "https://github.com/M2203114/anitv-releases/releases/download/v0.9.6/Peek-0.9.6-mac.zip"
+    "mac": "https://github.com/M2203114/anitv-releases/releases/download/v0.9.6/Peek-0.9.6-mac.zip",
+    "windows": "https://github.com/M2203114/anitv-releases/releases/download/v0.9.6/Peek-0.9.6-windows.msi"
   },
   "previousRelease": {
     "versionCode": 27,
